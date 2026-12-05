@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deep Drift Survey — 6 star systems · 44 worlds · 62 survey sites</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="view"></canvas>
+
+<div id="hud">
+  <header id="topbar">
+    <div id="title-block">
+      <h1>DEEP DRIFT SURVEY</h1>
+      <p id="sector-line">THE KESTREL REACH · 6 STAR SYSTEMS · 44 WORLDS · 62 SURVEY SITES · A DECK OF 24 DISCOVERIES</p>
+    </div>
+    <div id="clock-block">
+      <div class="stat"><label>DAY</label><span id="day-num">1 / 90</span></div>
+      <div class="stat"><label>SYSTEM</label><span id="system-name">Aurelion</span></div>
+      <div class="stat"><label>VELOCITY</label><span id="speed-num">0 u/s</span></div>
+    </div>
+  </header>
+
+  <aside id="resources">
+    <div class="bar-row"><label>FUEL</label><div class="bar"><div id="fuel-fill" class="fill"></div></div><span id="fuel-num">100</span></div>
+    <div class="bar-row"><label>HULL</label><div class="bar"><div id="hull-fill" class="fill"></div></div><span id="hull-num">100</span></div>
+    <div class="stat-row"><label>DATA CORES</label><span id="data-num">0</span></div>
+    <div class="stat-row"><label>SALVAGE</label><span id="salvage-num">0</span></div>
+    <div class="stat-row"><label>DISCOVERIES</label><span id="found-num">0 / 25</span></div>
+    <canvas id="chart" width="232" height="232"></canvas>
+    <p id="chart-caption">SECTOR CHART — IT FILLS WHERE YOUR SCANS HAVE BEEN</p>
+  </aside>
+
+  <aside id="log-panel">
+    <h2>SHIP'S LOG — WHAT WAS FOUND</h2>
+    <ul id="log-list"></ul>
+  </aside>
+
+  <div id="toast"></div>
+  <div id="banner"></div>
+  <footer id="controls">W / ↑ THRUST · A D ROTATE · S / ↓ BRAKE · SPACE SCAN · HOLD E TO SURVEY · F DOCK &amp; TRADE · CLICK SETS A WAYPOINT</footer>
+</div>
+
+<div id="title-screen">
+  <div class="title-card">
+    <h1>DEEP DRIFT SURVEY</h1>
+    <p class="title-sub">6 STAR SYSTEMS · 44 WORLDS · 62 SURVEY SITES · 90 DAYS · ONE SHIP</p>
+    <p class="title-story">The Kestrel Reach was charted once, badly, a century ago. The Survey
+    Office wants it done properly: twenty-five discoveries, logged and witnessed, before the
+    contract clock runs out on day 90. Your ship drifts on real momentum — thrust costs fuel,
+    coasting is free, and the shortest route is rarely the cheapest. Scan to reveal what is out
+    there. Hold position over a world, a wreck or a ruin to survey it. Scoop fuel from gas
+    giants, trade salvage for repairs at the two starbases, and mind the discoveries that bite.</p>
+    <ul class="title-controls">
+      <li><b>W / ↑</b> thrust &nbsp; <b>A D</b> rotate &nbsp; <b>S / ↓</b> brake</li>
+      <li><b>SPACE</b> scan ping — reveals sites in range</li>
+      <li><b>HOLD E</b> survey the site you are drifting over</li>
+      <li><b>F</b> dock at a starbase — salvage buys fuel and hull plates</li>
+      <li><b>CLICK</b> drop a waypoint on the chart</li>
+    </ul>
+    <p class="title-go">CLICK OR PRESS ENTER TO LAUNCH</p>
+  </div>
+</div>
+
+<div id="end-screen" hidden>
+  <div class="title-card">
+    <h1 id="end-title">CONTRACT COMPLETE</h1>
+    <p id="end-body"></p>
+    <p class="title-go" id="end-hint">ENTER — fly the expedition again</p>
+  </div>
+</div>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
